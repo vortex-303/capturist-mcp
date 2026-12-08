@@ -1,5 +1,7 @@
 # capturist-mcp
 
+[![vortex-303/capturist-mcp MCP server](https://glama.ai/mcp/servers/vortex-303/capturist-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vortex-303/capturist-mcp)
+
 **Give Claude, ChatGPT, Codex and other AI apps your Mac screenshots.** `capturist` is the command line tool and local MCP server for [Capturist](https://capturist.nodetools.org), the Mac app that keeps your screenshots, saved text and clipboard in one private library and reads the words inside every screenshot on your Mac.
 
 Ask your AI app things like:
@@ -8,7 +10,9 @@ Ask your AI app things like:
 - “Find the screenshot with the Acme invoice and read me the total.”
 - “What did the error I captured an hour ago say?”
 
-It's a local server: everything stays on your Mac. macOS 14 Sonoma or later, Apple silicon or Intel. You need [Capturist](https://capturist.nodetools.org) installed: the free beta, Capturist Complete, or Capturist from the Mac App Store.
+It's a local server: everything stays on your Mac. macOS 14 Sonoma or later, Apple silicon or Intel. You need [Capturist from the Mac App Store](https://apps.apple.com/app/id6833894663) installed (free download; the first 25 captures are free). Capturist is also on iPhone, with the same purchase, but the MCP server and CLI are Mac-only.
+
+New to this? [How Claude or ChatGPT can read your Mac screenshots](https://capturist.nodetools.org/guides/ai-read-screenshots-mac/) walks through it.
 
 ## Install
 
