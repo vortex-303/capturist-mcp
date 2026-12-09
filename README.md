@@ -87,16 +87,14 @@ Then reopen the app. For any other MCP client:
 | `get_capture` | One capture: details, the text inside it, and the image |
 | `capture_text` | Just the text inside a capture (errors, logs, code) |
 | `recent_clips` | Recent clipboard text, if clipboard history is on in Capturist |
-| `save_snippet`, `save_image` | Add text or an image to the library, only if you allow it in Capturist |
 
 ## How it works
 
-`capturist mcp` is a standard MCP server over stdio.
+`capturist mcp` is a standard MCP server over stdio. It opens your Capturist library read-only and reads it itself: recent captures, search, the text inside screenshots, and the image files. It never writes to the library, and Capturist uploads nothing.
 
-- **Relay:** when Capturist 1.1 or later is open with Settings › AI Agents on, it forwards every message to the app's own server on `127.0.0.1`, so your AI apps get every tool, under the app's rules.
-- **Direct:** when the app is closed, or on Capturist 1.0, it opens your library read-only and reads it itself.
+Text inside screenshots is recognized with Apple's on-device Vision framework. See [SECURITY.md](SECURITY.md) for the details.
 
-Text inside screenshots is recognized with Apple's on-device Vision framework. See [SECURITY.md](SECURITY.md) for the details of the local connection.
+Development builds of Capturist can run their own local server; when one is open, `capturist mcp` relays to it instead of reading the library directly. The Mac App Store build has no server, so there it is always read-only — by design: your AI apps can find and read your captures, nothing more.
 
 ## Command line
 
