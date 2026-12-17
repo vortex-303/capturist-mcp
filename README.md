@@ -1,4 +1,6 @@
 # capturist-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vortex-303-capturist-mcp-b0de1486/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vortex-303-capturist-mcp-b0de1486)
+
 
 [![vortex-303/capturist-mcp MCP server](https://glama.ai/mcp/servers/vortex-303/capturist-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vortex-303/capturist-mcp)
 
